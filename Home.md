@@ -43,7 +43,7 @@ The obtained output is as follows :
 
 ![](https://github.com/SindhujaThoutula/ICP---8/blob/master/Documentation/output.PNG)
 
-![](https://github.com/SindhujaThoutula/ICP---8/blob/master/Documentation/server%20side%20requests1.png)
+![](https://github.com/SindhujaThoutula/ICP---8/blob/master/Documentation/output%20screen%20when%20called%20from%20server%20side1.png)
 
 **SOURCE CODE :** 
 
