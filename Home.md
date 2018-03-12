@@ -1,8 +1,14 @@
 ## ICP 8 SUBMISSION ## 
 
-**NAME : SINDHUJA THOUTULA**
+**Name : Sindhuja Thoutula** 
 
-**CLASS ID : "43"**
+**Class ID : "43"**
+
+**Member 2 : Ratnavalli Avasarala**
+
+**Class ID : "2"**
+
+**Wiki link :** https://github.com/ratnavalli24/ICP-8/wiki/ICP-8
 
 **1.Use your project's specific web service and display relevant result.**
 
@@ -55,6 +61,5 @@ www.youtube.com
 
 https://openweathermap.org/api
 
-sourcecode
 
 
